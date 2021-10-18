@@ -1,1 +1,1 @@
-Welcome to the stramate wiki!
+Welcome to the **StraMate** wiki!
