@@ -1,0 +1,37 @@
+## Glossary
+
+- ATL: Acute Training Load or **Fatigue** 
+- CTL: Chronic Training Load or **Fitness**
+- TSB: Training Stress Balance or **Form**
+
+
+## Fitness (CTL)
+
+**Chronic Training Load** (Fitness) combines duration and intensity to provide a value of 
+how much an athlete has trained **historically**.
+
+Think of Chronic Training Load as a measure of your true fitness. It’s an ongoing average of
+your daily training (TSS load) specifically looking at the last six weeks or 42 days of data
+points. This ultimately shows your long-term training load and gives a trend line of where the
+athlete is going. A positive (upward) trending line shows an increasing training load and decreasing
+(downward line) shows a decreasing level of incurred training load.
+
+## Fatigue (ATL)
+
+**Acute Training Load** (Fatigue) combines duration and intensity to provide a value of how much
+ an athlete has **recently** trained. 
+
+Acute Training Load looks at how your most recent training impacts your body. Acute Training Load
+calculates a rolling average of your workout TSS over the last seven days. There is a correlation
+between fatigue and fitness scores — when your fatigue score is less than your current fitness score,
+you will normally see a positive TSB value. However, if you are deep into training you will see
+a fatigue score that is greater than your CTL score.
+
+## Form (TSB)
+
+TSB = CTL - ATL
+
+**Training Stress Balance** (TSB) is the "ready to race" metric where the more negative the number,
+the deeper in "the hole" an athlete is and the more positive the number the more recovered and ready
+perform the athlete is.
+
