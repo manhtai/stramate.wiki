@@ -35,3 +35,9 @@ TSB = CTL - ATL
 the deeper in "the hole" an athlete is and the more positive the number the more recovered and ready
 perform the athlete is.
 
+### References
+
+- https://www.trainingpeaks.com/coach-blog/a-coachs-guide-to-atl-ctl-tsb/
+- https://help.trainingpeaks.com/hc/en-us/articles/204071894-Fatigue-ATL-
+- https://help.trainingpeaks.com/hc/en-us/articles/204071884-Fitness-CTL-
+- https://help.trainingpeaks.com/hc/en-us/articles/204071764-Form-TSB-
