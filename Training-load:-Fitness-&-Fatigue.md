@@ -1,9 +1,16 @@
 ## Glossary
 
+- TSS: Training Stress Score
 - ATL: Acute Training Load or **Fatigue** 
 - CTL: Chronic Training Load or **Fitness**
 - TSB: Training Stress Balance or **Form**
 
+## Training Stress Score (TSS)
+
+TSS is an estimate of the training load created by a workout based on intensity and
+duration.  A 1-hour cycling activity at maximum steady-state intensity is 100 TSS
+(111 for running). TSS can be used to determine how much recovery may be needed after
+a given workout. TSS is also used to calculate Fitness (CTL) and Fatigue (ATL).
 
 ## Fitness (CTL)
 
@@ -29,7 +36,7 @@ a fatigue score that is greater than your CTL score.
 
 ## Form (TSB)
 
-TSB = CTL - ATL
+> **TSB = CTL - ATL**
 
 **Training Stress Balance** (TSB) is the "ready to race" metric where the more negative the number,
 the deeper in "the hole" an athlete is and the more positive the number the more recovered and ready
