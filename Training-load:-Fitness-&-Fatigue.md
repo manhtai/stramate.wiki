@@ -36,11 +36,18 @@ a fatigue score that is greater than your CTL score.
 
 ## Form (TSB)
 
-> **TSB = CTL - ATL**
+> **Form (TSB) = Yesterday's Fitness (CTL) - Yesterday's Fatigue (ATL)**
 
 **Training Stress Balance** (TSB) is the "ready to race" metric where the more negative the number,
 the deeper in "the hole" an athlete is and the more positive the number the more recovered and ready
 perform the athlete is.
+
+- The TSB value for today **represents tomorrow's value**, not today's, because athletes want to know
+how fresh they'll be before tomorrow's workout or race. 
+- A positive TSB number means that you are 'Fresh', or over adapted to your current training load.  
+- A neutral or nearly neutral TSB number means that you are adapted to your current training load. 
+- A negative TSB number means you are not adapted to a training load.
+
 
 ### References
 
